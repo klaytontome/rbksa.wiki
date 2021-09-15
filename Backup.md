@@ -24,6 +24,9 @@ pv ./mysql-dump.sql | mysql -u user -p databasename
 # -p - will ask for the mysql password
 # databasename — the mysql database where we want to import the file
 
+# To 'zip' added pipe "gunzip"
+pv ./mysql-dump.sql.gz | gunzip | mysql -u user -p databasename
+
 
 `pv dump.sql.gz | zcat | mysql -u user -ppasswd database`
 
