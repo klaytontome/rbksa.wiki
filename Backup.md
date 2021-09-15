@@ -1,6 +1,6 @@
 Backup Zabbix em produção 4.x
 
-# Primeiro diretório para receber os arquivos
+# Diretórios
 
 `mkdir /opt/zabbix_backup/`
 
