@@ -15,6 +15,16 @@ PV
 
 `apt install pv`
 
+# The command
+pv ./mysql-dump.sql | mysql -u user -p databasename
+
+# pv — for monitoring the progress
+# mysql-dump.sql — the file we want to import
+# user — the mysql user
+# -p - will ask for the mysql password
+# databasename — the mysql database where we want to import the file
+
+
 `pv dump.sql.gz | zcat | mysql -u user -ppasswd database`
 
 `mysqldump <parameters> | pv --progress --size 100m > dumpfile.sql`
