@@ -9,7 +9,11 @@ Fazer o backup do banco de dados completo
 `mysqldump -u root -p zabbix > /opt/zabbix_backup/dbzabbix_%Y%m%d_%H%I%S.sql`
 
 
+***
+
 PV
+
+`apt install pv`
 
 `pv dump.sql.gz | zcat | mysql -u user -ppasswd database`
 
