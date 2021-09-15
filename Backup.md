@@ -32,6 +32,8 @@ pv ./mysql-dump.sql.gz | gunzip | mysql -u user -p databasename
 
 `mysqldump <parameters> | pv --progress --size 100m > dumpfile.sql`
 
+`zcat dbpackfile.sql.gz | pv -cN zcat | mysql -uuser -ppass dbname`
+
 
 
 ***
