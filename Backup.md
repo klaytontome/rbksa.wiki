@@ -13,7 +13,11 @@ PV
 
 `pv dump.sql.gz | zcat | mysql -u user -ppasswd database`
 
+`mysqldump <parameters> | pv --progress --size 100m > dumpfile.sql`
 
+
+
+***
 
 Manutenção
 
